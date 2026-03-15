@@ -1,2 +1,1 @@
-# Ai.Ai
-My creation
+Name = input("What is your name ?")
